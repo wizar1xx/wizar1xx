@@ -21,7 +21,7 @@
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.comchronos-net">ChronosNet</a> — Distributed Task Broker</h3>
       <a href="https://github.comchronos-net">
-        <img src="https://githubusercontent.comchronos-net/main/preview.png" alt="ChronosNet Web Console" width="100%" />
+        <img src="https://raw.https://githubusercontent.comwizar1xx/chronos-net/main/preview.png" alt="ChronosNet Web Console" width="100%" />
       </a>
       <p><b>Отказоустойчивый брокер фоновых задач (Producer / Consumer)</b></p>
       <ul>
@@ -34,7 +34,7 @@
     <td width="50%" valign="top">
       <h3>📡 <a href="https://github.compulse-guard">PulseGuard</a> — Uptime & Latency Monitor</h3>
       <a href="https://github.compulse-guard">
-        <img src="https://githubusercontent.compulse-guard/main/preview.png" alt="PulseGuard Telemetry UI" width="100%" />
+        <img src="https://raw.https://githubusercontent.comwizar1xx/pulse-guard/main/preview.png" alt="PulseGuard Telemetry UI" width="100%" />
       </a>
       <p><b>Асинхронный микросервис мониторинга API и задержек</b></p>
       <ul>
@@ -100,3 +100,4 @@ tools       = ["Git", "GitHub", "VS Code", "REST API"]
 <div align="center">
   <code>[ STATUS: READY FOR BACKEND / PYTHON ENGINEERING CHALLENGES ]</code>
 </div>
+
