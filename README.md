@@ -1,11 +1,11 @@
 ﻿<div align="center">
-  <img src="header.svg" alt="wizar1xx banner" width="100%" />
+  <a href="#wizar1xx"><img src="header.svg" alt="wizar1xx banner" width="100%" /></a>
   <br><br>
-  <img src="pills.svg" alt="Tech Stack Badges" width="100%" />
+  <a href="#wizar1xx"><img src="pills.svg" alt="Tech Stack Badges" width="100%" /></a>
 </div>
 
 <br>
-<img src="divider.svg" width="100%" />
+<a href="#wizar1xx"><img src="divider.svg" width="100%" /></a>
 
 ### `01 // FEATURED ENGINEERING PROJECTS`
 
@@ -90,7 +90,7 @@
 </table>
 
 <br>
-<img src="divider.svg" width="100%" />
+<a href="#wizar1xx"><img src="divider.svg" width="100%" /></a>
 
 ### `02 // SYSTEM CONFIGURATION`
 
@@ -115,4 +115,5 @@ tools       = ["Git", "GitHub", "VS Code", "REST API"]
 ```
 
 </details>
+
 
