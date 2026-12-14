@@ -19,52 +19,79 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.comchronos-net">ChronosNet</a> — Distributed Task Broker</h3>
-      <a href="https://github.comchronos-net">
-        <img src="https://raw.https://githubusercontent.comwizar1xx/chronos-net/main/preview.png" alt="ChronosNet Web Console" width="100%" />
-      </a>
-      <p><b>Отказоустойчивый брокер фоновых задач (Producer / Consumer)</b></p>
+      <h3>⚡ <a href="https://github.com/wizar1xx/chronos-net">ChronosNet</a> <code>v1.0</code></h3>
+      <p><b>Distributed Task Queue & Background Worker Broker</b></p>
+      <p>Отказоустойчивый брокер фоновых задач с пулом асинхронных воркеров и веб-консолью управления.</p>
       <ul>
-        <li><b>Concurrency Control:</b> атомарный захват задач через транзакции <code>BEGIN IMMEDIATE</code> (защита от <i>race condition</i>)</li>
-        <li><b>Resilience:</b> экспоненциальный повтор при сбоях (<i>Exponential Backoff</i>)</li>
-        <li><b>Observability:</b> карантин упавших задач (<i>Dead Letter Queue</i>) и ретрай из веб-UI</li>
+        <li><b>Zero Race Conditions:</b> атомарный захват задач через транзакции <code>BEGIN IMMEDIATE</code></li>
+        <li><b>Self-Healing:</b> экспоненциальный повтор при сбоях (<i>Exponential Backoff</i> ^n$)</li>
+        <li><b>Dead Letter Queue:</b> карантин упавших задач и ручной перезапуск из UI</li>
       </ul>
-      <p><code>Python</code> <code>FastAPI</code> <code>aiosqlite</code> <code>Asyncio</code></p>
+      <details>
+        <summary><code>[ Architecture Pipeline ]</code></summary>
+        <pre>API (Producer) ──▶ SQLite WAL (Queue) ──▶ Async Workers (x3)
+                                                │
+                         DLQ (DEAD) ◀── [Fail] ─┴─ [OK] ──▶ COMPLETED</pre>
+      </details>
+      <br>
+      <p><b>Stack:</b> <code>Python 3.10+</code> • <code>FastAPI</code> • <code>aiosqlite</code> • <code>Asyncio</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📡 <a href="https://github.compulse-guard">PulseGuard</a> — Uptime & Latency Monitor</h3>
-      <a href="https://github.compulse-guard">
-        <img src="https://raw.https://githubusercontent.comwizar1xx/pulse-guard/main/preview.png" alt="PulseGuard Telemetry UI" width="100%" />
-      </a>
-      <p><b>Асинхронный микросервис мониторинга API и задержек</b></p>
+      <h3>📡 <a href="https://github.com/wizar1xx/pulse-guard">PulseGuard</a> <code>v1.0</code></h3>
+      <p><b>Async Uptime & Latency Monitoring Microservice</b></p>
+      <p>Микросервис параллельного опроса эндпоинтов с записью телеметрии и живым дашбордом.</p>
       <ul>
-        <li><b>Non-Blocking I/O:</b> параллельный опрос эндпоинтов через <code>httpx.AsyncClient</code></li>
-        <li><b>Time-Series Storage:</b> неблокирующая запись метрик и статусов в SQLite</li>
-        <li><b>Real-Time UI:</b> живой дашборд с отрисовкой спарклайнов на HTML5 Canvas</li>
+        <li><b>Concurrent Polling:</b> неблокирующий опрос API через <code>httpx.AsyncClient</code></li>
+        <li><b>Time-Series Storage:</b> асинхронная запись метрик и статусов в SQLite</li>
+        <li><b>Live Telemetry UI:</b> отрисовка графиков задержки (sparklines) на HTML5 Canvas</li>
       </ul>
-      <p><code>Python</code> <code>FastAPI</code> <code>HTTPX</code> <code>Canvas JS</code></p>
+      <details>
+        <summary><code>[ Architecture Pipeline ]</code></summary>
+        <pre>Background Poller ──▶ httpx.gather() ──▶ Target APIs (200/503)
+        │
+        ▼
+  SQLite Metrics ──▶ FastAPI REST ──▶ HTML5 Canvas Dashboard</pre>
+      </details>
+      <br>
+      <p><b>Stack:</b> <code>Python 3.10+</code> • <code>FastAPI</code> • <code>HTTPX</code> • <code>Canvas JS</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.comlog-sentinel-">LogSentinel</a> — Streaming Security Analyzer</h3>
-      <p><b>Потоковый парсер веб-логов и детектор сетевых аномалий</b></p>
+      <h3>🛡️ <a href="https://github.com/wizar1xx/log-sentinel-">LogSentinel</a> <code>CLI</code></h3>
+      <p><b>Streaming Web-Log Analyzer & Anomaly Detector</b></p>
+      <p>Высокопроизводительный анализатор логов Nginx/Apache для выявления сетевых атак.</p>
       <ul>
-        <li><b>O(1) Memory Footprint:</b> чтение гигабайтных логов через генераторы без загрузки в RAM</li>
-        <li><b>Anomaly Detection:</b> поиск Bruteforce и HTTP Flood методом скользящего окна (<code>deque</code>)</li>
+        <li><b>O(1) Memory Footprint:</b> потоковое чтение через генераторы без загрузки в RAM</li>
+        <li><b>Threat Detection:</b> поиск Bruteforce и HTTP Flood методом скользящего окна (<code>deque</code>)</li>
         <li><b>Benchmark Suite:</b> встроенный генератор синтетического трафика и экспорт в JSON</li>
       </ul>
-      <p><code>Python</code> <code>Regex</code> <code>Sliding Window</code> <code>CLI</code></p>
+      <details>
+        <summary><code>[ Detection Engine ]</code></summary>
+        <pre>access.log (Stream) ──▶ Regex Parser ──▶ Sliding Window (deque)
+                                                │
+                       JSON Report ◀── [Bruteforce / Flood / Probing]</pre>
+      </details>
+      <br>
+      <p><b>Stack:</b> <code>Python</code> • <code>Regex</code> • <code>Sliding Window</code> • <code>CLI</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 <a href="https://github.comRocket-landing">Rocket-Landing</a> — Flight Control Sim</h3>
-      <p><b>Инженерная симуляция автоматической посадки ступени</b></p>
+      <h3>🚀 <a href="https://github.com/wizar1xx/Rocket-landing">Rocket-Landing</a> <code>R&D</code></h3>
+      <p><b>Autonomous Reusable Stage Landing Simulation</b></p>
+      <p>Инженерная симуляция автоматической посадки и стабилизации возвращаемой ступени.</p>
       <ul>
         <li><b>Control Theory:</b> моделирование динамики спуска и стабилизации в реальном времени</li>
-        <li><b>Physics Engine:</b> расчет вектора тяги, гравитации и компенсации отклонений</li>
-        <li><b>Engineering R&D:</b> прикладной проект на стыке механики и программирования</li>
+        <li><b>Physics Mechanics:</b> расчет вектора тяги, гравитации и компенсации отклонений</li>
+        <li><b>Applied Math:</b> численное интегрирование уравнений движения</li>
       </ul>
-      <p><code>Physics</code> <code>Simulation</code> <code>Control Systems</code> <code>Web</code></p>
+      <details>
+        <summary><code>[ Control Loop ]</code></summary>
+        <pre>Telemetry (Alt/Vel/Angle) ──▶ PID / Guidance Controller
+         ▲                               │
+         └────── Physics Engine ◀── Thrust & Gimbal Vector</pre>
+      </details>
+      <br>
+      <p><b>Stack:</b> <code>Physics</code> • <code>Control Systems</code> • <code>JavaScript</code> • <code>HTML5</code></p>
     </td>
   </tr>
 </table>
@@ -100,4 +127,3 @@ tools       = ["Git", "GitHub", "VS Code", "REST API"]
 <div align="center">
   <code>[ STATUS: READY FOR BACKEND / PYTHON ENGINEERING CHALLENGES ]</code>
 </div>
-
