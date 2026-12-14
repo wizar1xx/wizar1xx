@@ -1,16 +1,21 @@
-## Hi there 👋
+### Привет, я Степан (`@wizar1xx`) 👋
 
-<!--
-**wizar1xx/wizar1xx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend / Python Developer** — проектирую асинхронные веб-сервисы, системы мониторинга и отказоустойчивые очереди задач.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Технологический стек
+
+- **Языки:** Python 3.10+, SQL, JavaScript (ES6+), HTML5/CSS3
+- **Фреймворки и библиотеки:** FastAPI, Uvicorn, Asyncio, HTTPX, Pydantic
+- **Базы данных и инструменты:** SQLite (`aiosqlite`), Git, REST API
+
+---
+
+### 🚀 Ключевые проекты в портфолио
+
+| Проект | Описание | Стек |
+| :--- | :--- | :--- |
+| **[ChronosNet](https://github.com)** | Распределенный брокер фоновых задач с пулом асинхронных воркеров, атомарной блокировкой (защита от race condition), экспоненциальным повтором (Retry) и Dead Letter Queue (DLQ). | `FastAPI` `aiosqlite` `Asyncio` |
+| **[PulseGuard](https://github.com)** | Асинхронный микросервис для мониторинга доступности (Uptime) и задержки (Latency) API с живым веб-дашбордом и отрисовкой графиков на Canvas. | `FastAPI` `httpx` `SQLite` `JS` |
+| **[LogSentinel](https://github.com)** | Потоковый парсер веб-логов и детектор аномалий трафика (Bruteforce, HTTP Flood, Directory Probing) на базе алгоритма скользящего окна без нагрузки на RAM. | `Python` `Regex` `CLI` |
