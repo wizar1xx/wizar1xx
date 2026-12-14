@@ -15,43 +15,11 @@ Stepan (@wizar1xx) — Backend & Systems Engineer
 
 ### `// Featured Engineering Projects`
 
-<table>
-  <tr>
-    <th align="left">Проект</th>
-    <th align="left">Архитектура и решаемая задача</th>
-    <th align="left">Стек</th>
-  </tr>
-  <tr>
-    <td><b><a href="/wizar1xx/chronos-net">ChronosNet</a></b></td>
-    <td>
-      Распределенный брокер фоновых задач (Producer/Consumer).<br>
-      • Атомарный захват задач (защита от <i>race condition</i>)<br>
-      • Экспоненциальный повтор при сбоях (<i>Exponential Backoff</i>)<br>
-      • Карантин (<i>Dead Letter Queue</i>) и веб-панель управления
-    </td>
-    <td><code>FastAPI</code><br><code>aiosqlite</code><br><code>Asyncio</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="/wizar1xx/pulse-guard">PulseGuard</a></b></td>
-    <td>
-      Асинхронный микросервис для мониторинга Uptime и Latency.<br>
-      • Параллельный опрос эндпоинтов без блокировки потока<br>
-      • Неблокирующая запись метрик в SQLite<br>
-      • Живой веб-дашборд с отрисовкой графиков на Canvas
-    </td>
-    <td><code>FastAPI</code><br><code>HTTPX</code><br><code>SQLite</code><br><code>Canvas JS</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="/wizar1xx/log-sentinel-">LogSentinel</a></b></td>
-    <td>
-      Потоковый анализатор веб-логов и детектор аномалий трафика.<br>
-      • Чтение файлов через генераторы (<i>O(1)</i> по памяти)<br>
-      • Детекция Bruteforce и HTTP Flood методом скользящего окна<br>
-      • Генерация JSON-отчетов и синтетического трафика
-    </td>
-    <td><code>Python</code><br><code>Regex</code><br><code>Deque</code><br><code>CLI</code></td>
-  </tr>
-</table>
+| Проект | Архитектура и решаемая задача | Стек |
+| :--- | :--- | :--- |
+| **[ChronosNet](https://github.com)** | Распределенный брокер фоновых задач (Producer/Consumer).<br>• Атомарный захват задач (защита от *race condition*)<br>• Экспоненциальный повтор при сбоях (*Exponential Backoff*)<br>• Карантин (*Dead Letter Queue*) и веб-панель управления | `FastAPI`<br>`aiosqlite`<br>`Asyncio` |
+| **[PulseGuard](https://github.com)** | Асинхронный микросервис для мониторинга Uptime и Latency.<br>• Параллельный опрос эндпоинтов без блокировки потока<br>• Неблокирующая запись метрик в SQLite<br>• Живой веб-дашборд с отрисовкой графиков на Canvas | `FastAPI`<br>`HTTPX`<br>`SQLite`<br>`Canvas JS` |
+| **[LogSentinel](https://github.com)** | Потоковый анализатор веб-логов и детектор аномалий трафика.<br>• Чтение файлов через генераторы (*O(1)* по памяти)<br>• Детекция Bruteforce и HTTP Flood методом скользящего окна<br>• Генерация JSON-отчетов и синтетического трафика | `Python`<br>`Regex`<br>`Deque`<br>`CLI` |
 
 ---
 
@@ -67,4 +35,3 @@ concepts:
   - High-Throughput Log Streaming & Security Auditing
   - RESTful API Design & Real-time Telemetry
 ```
-
