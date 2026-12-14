@@ -1,16 +1,13 @@
 <div align="center">
 
-```text
+```bash
 \$ whoami
 Stepan (@wizar1xx) — Backend & Systems Engineer
 ```
 
 **Проектирую асинхронные веб-сервисы, отказоустойчивые очереди задач и системы мониторинга.**
 
-[![Python](https://shields.io)](https://github.com)
-[![FastAPI](https://shields.io)](https://github.com)
-[![SQLite](https://shields.io)](https://github.com)
-[![C++](https://shields.io)](https://github.com)
+`Python 3.10+` • `FastAPI` • `Asyncio` • `SQLite` • `C++` • `REST API`
 
 </div>
 
@@ -70,3 +67,4 @@ concepts:
   - High-Throughput Log Streaming & Security Auditing
   - RESTful API Design & Real-time Telemetry
 ```
+
