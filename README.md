@@ -1,87 +1,99 @@
 ```text
-             _                _              
-  __      __(_)______ _ _ __ / |_  ____  __  
-  \ \ /\ / /| |_  / _` | '__|| \ \/ /\ \/ /  
-   \ V  V / | |/ / (_| | |   | |>  <  >  <   
-    \_/\_/  |_/___\__,_|_|   |_/_/\_\/_/\_\  
-                                             
-  > Stepan (@wizar1xx) :: Backend & Systems Developer
-  > Focus: High-Throughput Async Services, Distributed Queues & Telemetry
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  root@wizar1xx:~# ./init_profile.sh --mode=production                         │
+│                                                                              │
+│             _                _                                               │
+│  __      __(_)______ _ _ __ / |_  ____  __                                   │
+│  \ \ /\ / /| |_  / _` | '__|| \ \/ /\ \/ /                                   │
+│   \ V  V / | |/ / (_| | |   | |>  <  >  <                                    │
+│    \_/\_/  |_/___\__,_|_|   |_/_/\_\/_/\_\                                   │
+│                                                                              │
+│  [STATUS]  ONLINE  ::  Backend & Systems Engineer                            │
+│  [FOCUS]   Async Python • Distributed Queues • Real-Time Telemetry • Physics │
+└──────────────────────────────────────────────────────────────────────────────┘
 ```
+
+<div align="center">
+  <img src="https://githubusercontent.com" alt="Contribution Snake" />
+</div>
 
 ---
 
-### `01 // PRODUCTION & PORTFOLIO PROJECTS`
+### `01 // FEATURED SYSTEMS & LIVE PREVIEWS`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com">ChronosNet</a></h3>
-      <p><i>Distributed Task Queue & Background Worker Broker</i></p>
+      <h3>⚡ <a href="https://github.com/wizar1xx/chronos-net">ChronosNet — Task Broker</a></h3>
+      <a href="https://github.com/wizar1xx/chronos-net">
+        <img src="https://githubusercontent.com" alt="ChronosNet UI" width="100%" />
+      </a>
+      <p><b>Распределенный брокер фоновых задач и воркеров</b></p>
       <ul>
         <li><b>Zero Race Conditions:</b> атомарный захват задач через транзакции <code>BEGIN IMMEDIATE</code></li>
-        <li><b>Fault Tolerance:</b> экспоненциальный повтор при сбоях (<i>Exponential Backoff</i>)</li>
-        <li><b>Dead Letter Queue:</b> изоляция упавших задач и ручной ретрай через UI</li>
+        <li><b>Self-Healing:</b> экспоненциальный повтор при сбоях (<i>Exponential Backoff</i>)</li>
+        <li><b>Dead Letter Queue:</b> карантин упавших задач и ручной ретрай из веб-консоли</li>
       </ul>
-      <p><code>Python</code> <code>FastAPI</code> <code>aiosqlite</code> <code>Asyncio</code></p>
+      <p><code>Python 3.10+</code> <code>FastAPI</code> <code>aiosqlite</code> <code>Asyncio</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📡 <a href="https://github.com">PulseGuard</a></h3>
-      <p><i>Async Uptime & Latency Monitoring Microservice</i></p>
+      <h3>📡 <a href="https://github.com/wizar1xx/pulse-guard">PulseGuard — Uptime Monitor</a></h3>
+      <a href="https://github.com/wizar1xx/pulse-guard">
+        <img src="https://githubusercontent.com" alt="PulseGuard UI" width="100%" />
+      </a>
+      <p><b>Асинхронный микросервис мониторинга API и задержек</b></p>
       <ul>
-        <li><b>Concurrent Polling:</b> параллельный опрос API через <code>httpx.AsyncClient</code></li>
-        <li><b>Non-blocking Storage:</b> асинхронная запись телеметрии в SQLite</li>
-        <li><b>Live Telemetry UI:</b> дашборд с отрисовкой графиков задержки на HTML5 Canvas</li>
+        <li><b>Concurrent Polling:</b> параллельный опрос эндпоинтов без блокировки потока</li>
+        <li><b>Non-Blocking I/O:</b> асинхронная запись метрик в SQLite</li>
+        <li><b>Live Telemetry:</b> дашборд с отрисовкой графиков задержки на HTML5 Canvas</li>
       </ul>
-      <p><code>Python</code> <code>FastAPI</code> <code>HTTPX</code> <code>Canvas JS</code></p>
+      <p><code>Python 3.10+</code> <code>FastAPI</code> <code>HTTPX</code> <code>Canvas JS</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com">LogSentinel</a></h3>
-      <p><i>Streaming Web-Log Analyzer & Anomaly Detector</i></p>
+      <h3>🛡️ <a href="https://github.com/wizar1xx/log-sentinel-">LogSentinel — Security Analyzer</a></h3>
+      <p><b>Потоковый парсер логов и детектор сетевых аномалий</b></p>
       <ul>
-        <li><b>O(1) Memory Footprint:</b> потоковый парсинг гигабайтных логов через генераторы</li>
+        <li><b>O(1) Memory Footprint:</b> чтение гигабайтных логов через генераторы без загрузки в RAM</li>
         <li><b>Threat Detection:</b> поиск Bruteforce и HTTP Flood методом скользящего окна (<code>deque</code>)</li>
-        <li><b>CLI & Reporting:</b> встроенный генератор атак и экспорт отчетов в JSON</li>
+        <li><b>Autonomous Benchmark:</b> встроенный генератор синтетического трафика и атак</li>
       </ul>
-      <p><code>Python</code> <code>Regex</code> <code>Algorithms</code> <code>CLI</code></p>
+      <p><code>Python</code> <code>Regex</code> <code>Sliding Window</code> <code>CLI</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 <a href="https://github.com">Rocket-Landing</a></h3>
-      <p><i>Autonomous Reusable Stage Landing Simulation</i></p>
+      <h3>🚀 <a href="https://github.com/wizar1xx/Rocket-landing">Rocket-Landing — Flight Control</a></h3>
+      <p><b>Инженерная симуляция автоматической посадки ступени</b></p>
       <ul>
-        <li><b>Control Theory:</b> моделирование динамики спуска и стабилизации ступени</li>
-        <li><b>Physics Engine:</b> расчет траектории, тяги и компенсации отклонений</li>
-        <li><b>Engineering:</b> прикладной проект на стыке механики и программирования</li>
+        <li><b>Control Theory:</b> моделирование динамики спуска и стабилизации в реальном времени</li>
+        <li><b>Physics Mechanics:</b> расчет вектора тяги, гравитации и компенсации отклонений</li>
+        <li><b>Engineering R&D:</b> прикладной проект на стыке физики и программирования</li>
       </ul>
-      <p><code>Physics</code> <code>Simulation</code> <code>Control Systems</code></p>
+      <p><code>Physics</code> <code>Simulation</code> <code>Control Systems</code> <code>Web</code></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### `02 // SYSTEM ARCHITECTURE & TECH STACK`
+### `02 // PRODUCTION STACK & ARCHITECTURE`
 
 ```toml
-[languages]
-primary   = ["Python 3.10+", "SQL", "C++"]
-scripting = ["JavaScript (ES6+)", "Lua", "PowerShell / Bash"]
+[core]
+languages   = ["Python 3.10+", "SQL", "C++", "JavaScript (ES6+)", "Lua"]
+paradigms   = ["Asynchronous Programming", "Producer/Consumer", "Event-Driven", "OOP"]
 
-[backend_and_async]
-frameworks = ["FastAPI", "Uvicorn", "Pydantic"]
-networking = ["asyncio", "httpx", "aiohttp", "REST API"]
-databases  = ["SQLite (aiosqlite)", "Relational Schema Design", "ACID Transactions"]
+[backend]
+frameworks  = ["FastAPI", "Uvicorn", "Pydantic"]
+networking  = ["asyncio", "httpx", "aiohttp", "REST API"]
+persistence = ["SQLite (aiosqlite)", "ACID Transactions", "Query Indexing"]
 
-[tools_and_workflow]
-environment = ["Git", "GitHub", "VS Code", "Linux / Windows"]
+[tooling]
+devops      = ["Git", "GitHub Actions (CI/CD)", "VS Code", "PowerShell / Bash"]
 ```
 
 ---
 
 <div align="center">
-
-**Открыт к стажировкам и позициям Junior / Junior+ Backend Python Developer**
-
+  <code>STATUS: READY FOR BACKEND / PYTHON ENGINEERING CHALLENGES</code>
 </div>
