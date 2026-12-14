@@ -1,0 +1,41 @@
+﻿<svg width="800" height="165" viewBox="0 0 800 165" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rgbText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4">
+        <animate attributeName="stop-color" values="#00f5d4;#00bbf9;#9b5de5;#f15bb5;#fee440;#00f5d4" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#9b5de5">
+        <animate attributeName="stop-color" values="#9b5de5;#f15bb5;#fee440;#00f5d4;#00bbf9;#9b5de5" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#f15bb5">
+        <animate attributeName="stop-color" values="#f15bb5;#fee440;#00f5d4;#00bbf9;#9b5de5;#f15bb5" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00bbf9"/>
+      <stop offset="50%" stop-color="#9b5de5"/>
+      <stop offset="100%" stop-color="#f15bb5"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="165" rx="14" fill="#090d16"/>
+  <rect width="800" height="165" rx="14" fill="url(#grid)" opacity="0.7"/>
+  <rect x="2" y="2" width="796" height="161" rx="13" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <circle cx="30" cy="26" r="5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="30" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#10b981">SYSTEM ONLINE</text>
+  <text x="772" y="30" text-anchor="end" font-family="Consolas, monospace" font-size="12" fill="#a855f7">ARCH // ASYNC-SYSTEMS</text>
+
+  <text x="50%" y="80" dominant-baseline="middle" text-anchor="middle" font-family="'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="900" letter-spacing="7" fill="url(#rgbText)">
+    WIZAR1XX
+  </text>
+
+  <text x="50%" y="128" dominant-baseline="middle" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="600" fill="#cbd5e1" letter-spacing="1.2">
+    Backend &amp; Systems Engineer  ::  High-Throughput Services &amp; Distributed Queues
+  </text>
+</svg>

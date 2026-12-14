@@ -1,0 +1,43 @@
+﻿<svg width="800" height="46" viewBox="0 0 800 46" xmlns="http://www.w3.org/2000/svg">
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12.5" font-weight="bold">
+    <!-- Python -->
+    <rect x="6" y="7" width="112" height="32" rx="16" fill="#0d1117" stroke="#38bdf8" stroke-width="1.4"/>
+    <circle cx="22" cy="23" r="4" fill="#38bdf8"/>
+    <text x="33" y="27" fill="#e2e8f0">Python 3.10+</text>
+
+    <!-- FastAPI -->
+    <rect x="128" y="7" width="92" height="32" rx="16" fill="#0d1117" stroke="#10b981" stroke-width="1.4"/>
+    <circle cx="144" cy="23" r="4" fill="#10b981"/>
+    <text x="155" y="27" fill="#e2e8f0">FastAPI</text>
+
+    <!-- Asyncio -->
+    <rect x="230" y="7" width="92" height="32" rx="16" fill="#0d1117" stroke="#a855f7" stroke-width="1.4"/>
+    <circle cx="246" cy="23" r="4" fill="#a855f7"/>
+    <text x="257" y="27" fill="#e2e8f0">Asyncio</text>
+
+    <!-- SQLite -->
+    <rect x="332" y="7" width="86" height="32" rx="16" fill="#0d1117" stroke="#0ea5e9" stroke-width="1.4"/>
+    <circle cx="348" cy="23" r="4" fill="#0ea5e9"/>
+    <text x="359" y="27" fill="#e2e8f0">SQLite</text>
+
+    <!-- C++ -->
+    <rect x="428" y="7" width="68" height="32" rx="16" fill="#0d1117" stroke="#818cf8" stroke-width="1.4"/>
+    <circle cx="444" cy="23" r="4" fill="#818cf8"/>
+    <text x="455" y="27" fill="#e2e8f0">C++</text>
+
+    <!-- JS -->
+    <rect x="506" y="7" width="108" height="32" rx="16" fill="#0d1117" stroke="#f59e0b" stroke-width="1.4"/>
+    <circle cx="522" cy="23" r="4" fill="#f59e0b"/>
+    <text x="533" y="27" fill="#e2e8f0">JavaScript</text>
+
+    <!-- HTTPX -->
+    <rect x="624" y="7" width="80" height="32" rx="16" fill="#0d1117" stroke="#ec4899" stroke-width="1.4"/>
+    <circle cx="640" cy="23" r="4" fill="#ec4899"/>
+    <text x="651" y="27" fill="#e2e8f0">HTTPX</text>
+
+    <!-- Git -->
+    <rect x="714" y="7" width="80" height="32" rx="16" fill="#0d1117" stroke="#f43f5e" stroke-width="1.4"/>
+    <circle cx="730" cy="23" r="4" fill="#f43f5e"/>
+    <text x="741" y="27" fill="#e2e8f0">Git/CI</text>
+  </g>
+</svg>

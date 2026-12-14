@@ -1,7 +1,7 @@
 ﻿<div align="center">
-  <img src="banner.svg" alt="wizar1xx banner" width="100%" />
+  <img src="header.svg" alt="wizar1xx banner" width="100%" />
   <br><br>
-  <img src="stack.svg" alt="Tech Stack Badges" width="100%" />
+  <img src="pills.svg" alt="Tech Stack Badges" width="100%" />
 </div>
 
 <br>
@@ -115,3 +115,4 @@ tools       = ["Git", "GitHub", "VS Code", "REST API"]
 ```
 
 </details>
+
