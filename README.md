@@ -23,7 +23,7 @@
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/wizar1xx/chronos-net">ChronosNet — Task Broker</a></h3>
       <a href="https://github.com/wizar1xx/chronos-net">
-        <img src="https://githubusercontent.comwizar1xx/chronos-net/main/preview.png" alt="ChronosNet Dashboard" width="100%" />
+        <img src="https://https://githubusercontent.com/chronos-net/main/preview.png" alt="ChronosNet Dashboard" width="100%" />
       </a>
       <p><b>Распределенный брокер фоновых задач (Producer / Consumer)</b></p>
       <ul>
@@ -36,7 +36,7 @@
     <td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/wizar1xx/pulse-guard">PulseGuard — Uptime Monitor</a></h3>
       <a href="https://github.com/wizar1xx/pulse-guard">
-        <img src="https://githubusercontent.comwizar1xx/pulse-guard/main/preview.png" alt="PulseGuard Dashboard" width="100%" />
+        <img src="https://https://githubusercontent.com/pulse-guard/main/preview.png" alt="PulseGuard Dashboard" width="100%" />
       </a>
       <p><b>Асинхронный микросервис мониторинга API и задержек</b></p>
       <ul>
