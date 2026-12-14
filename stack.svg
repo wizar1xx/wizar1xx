@@ -1,0 +1,27 @@
+﻿<svg width="800" height="44" viewBox="0 0 800 44" xmlns="http://www.w3.org/2000/svg">
+  <g font-family="'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <rect x="10" y="6" width="105" height="32" rx="8" fill="#2563eb"/>
+    <text x="62.5" y="26">Python 3.10+</text>
+
+    <rect x="125" y="6" width="90" height="32" rx="8" fill="#059669"/>
+    <text x="170" y="26">FastAPI</text>
+
+    <rect x="225" y="6" width="90" height="32" rx="8" fill="#7c3aed"/>
+    <text x="270" y="26">Asyncio</text>
+
+    <rect x="325" y="6" width="90" height="32" rx="8" fill="#0284c7"/>
+    <text x="370" y="26">SQLite</text>
+
+    <rect x="425" y="6" width="75" height="32" rx="8" fill="#4f46e5"/>
+    <text x="462.5" y="26">C++</text>
+
+    <rect x="510" y="6" width="105" height="32" rx="8" fill="#d97706"/>
+    <text x="562.5" y="26">JavaScript</text>
+
+    <rect x="625" y="6" width="75" height="32" rx="8" fill="#dc2626"/>
+    <text x="662.5" y="26">Git</text>
+
+    <rect x="710" y="6" width="80" height="32" rx="8" fill="#db2777"/>
+    <text x="750" y="26">HTTPX</text>
+  </g>
+</svg>

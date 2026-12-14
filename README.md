@@ -1,10 +1,13 @@
 ﻿<div align="center">
   <img src="banner.svg" alt="wizar1xx banner" width="100%" />
+  <br><br>
+  <img src="stack.svg" alt="Tech Stack Badges" width="100%" />
 </div>
 
----
+<br>
+<img src="divider.svg" width="100%" />
 
-### `01 // PRODUCTION & ENGINEERING PORTFOLIO`
+### `01 // FEATURED ENGINEERING PROJECTS`
 
 <table>
   <tr>
@@ -86,9 +89,10 @@
   </tr>
 </table>
 
----
+<br>
+<img src="divider.svg" width="100%" />
 
-### `02 // ARCHITECTURE & ENGINEERING PRINCIPLES`
+### `02 // SYSTEM CONFIGURATION`
 
 <details open>
 <summary><b>Развернуть конфигурацию стека (stack.toml)</b></summary>
@@ -111,11 +115,3 @@ tools       = ["Git", "GitHub", "VS Code", "REST API"]
 ```
 
 </details>
-
----
-
-<div align="center">
-  <code>[ STATUS: READY FOR BACKEND / PYTHON ENGINEERING CHALLENGES ]</code>
-</div>
-
-
