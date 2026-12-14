@@ -1,33 +1,15 @@
-```text
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  root@wizar1xx:~# ./init_profile.sh --mode=production                         │
-│                                                                              │
-│             _                _                                               │
-│  __      __(_)______ _ _ __ / |_  ____  __                                   │
-│  \ \ /\ / /| |_  / _` | '__|| \ \/ /\ \/ /                                   │
-│   \ V  V / | |/ / (_| | |   | |>  <  >  <                                    │
-│    \_/\_/  |_/___\__,_|_|   |_/_/\_\/_/\_\                                   │
-│                                                                              │
-│  [STATUS]  ONLINE  ::  Backend & Systems Engineer                            │
-│  [FOCUS]   Async Python • Distributed Queues • Real-Time Telemetry • Physics │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
-
 <div align="center">
-  <img src="https://githubusercontent.com" alt="Contribution Snake" />
+  <img src="https://demolab.com" alt="Typing SVG" />
 </div>
 
 ---
 
-### `01 // FEATURED SYSTEMS & LIVE PREVIEWS`
+### `01 // FEATURED SYSTEMS & ARCHITECTURE`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/wizar1xx/chronos-net">ChronosNet — Task Broker</a></h3>
-      <a href="https://github.com/wizar1xx/chronos-net">
-        <img src="https://githubusercontent.com" alt="ChronosNet UI" width="100%" />
-      </a>
+      <h3>⚡ <a href="https://github.com">ChronosNet — Task Broker</a></h3>
       <p><b>Распределенный брокер фоновых задач и воркеров</b></p>
       <ul>
         <li><b>Zero Race Conditions:</b> атомарный захват задач через транзакции <code>BEGIN IMMEDIATE</code></li>
@@ -37,10 +19,7 @@
       <p><code>Python 3.10+</code> <code>FastAPI</code> <code>aiosqlite</code> <code>Asyncio</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📡 <a href="https://github.com/wizar1xx/pulse-guard">PulseGuard — Uptime Monitor</a></h3>
-      <a href="https://github.com/wizar1xx/pulse-guard">
-        <img src="https://githubusercontent.com" alt="PulseGuard UI" width="100%" />
-      </a>
+      <h3>📡 <a href="https://github.com">PulseGuard — Uptime Monitor</a></h3>
       <p><b>Асинхронный микросервис мониторинга API и задержек</b></p>
       <ul>
         <li><b>Concurrent Polling:</b> параллельный опрос эндпоинтов без блокировки потока</li>
@@ -52,7 +31,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/wizar1xx/log-sentinel-">LogSentinel — Security Analyzer</a></h3>
+      <h3>🛡️ <a href="https://github.com">LogSentinel — Security Analyzer</a></h3>
       <p><b>Потоковый парсер логов и детектор сетевых аномалий</b></p>
       <ul>
         <li><b>O(1) Memory Footprint:</b> чтение гигабайтных логов через генераторы без загрузки в RAM</li>
@@ -62,7 +41,7 @@
       <p><code>Python</code> <code>Regex</code> <code>Sliding Window</code> <code>CLI</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 <a href="https://github.com/wizar1xx/Rocket-landing">Rocket-Landing — Flight Control</a></h3>
+      <h3>🚀 <a href="https://github.com">Rocket-Landing — Flight Control</a></h3>
       <p><b>Инженерная симуляция автоматической посадки ступени</b></p>
       <ul>
         <li><b>Control Theory:</b> моделирование динамики спуска и стабилизации в реальном времени</li>
@@ -76,7 +55,7 @@
 
 ---
 
-### `02 // PRODUCTION STACK & ARCHITECTURE`
+### `02 // PRODUCTION STACK & TELEMETRY`
 
 ```toml
 [core]
@@ -86,14 +65,13 @@ paradigms   = ["Asynchronous Programming", "Producer/Consumer", "Event-Driven", 
 [backend]
 frameworks  = ["FastAPI", "Uvicorn", "Pydantic"]
 networking  = ["asyncio", "httpx", "aiohttp", "REST API"]
-persistence = ["SQLite (aiosqlite)", "ACID Transactions", "Query Indexing"]
+databases   = ["SQLite (aiosqlite)", "ACID Transactions", "Query Indexing"]
 
 [tooling]
 devops      = ["Git", "GitHub Actions (CI/CD)", "VS Code", "PowerShell / Bash"]
 ```
 
----
-
 <div align="center">
-  <code>STATUS: READY FOR BACKEND / PYTHON ENGINEERING CHALLENGES</code>
+  <img src="https://vercel.app" alt="GitHub Stats" />
+  <img src="https://vercel.app" alt="Top Languages" />
 </div>
