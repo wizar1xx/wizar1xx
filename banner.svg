@@ -1,21 +1,21 @@
-﻿<svg width="800" height="140" viewBox="0 0 800 140" xmlns="http://w3.org">
+﻿<svg width="800" height="140" viewBox="0 0 800 140" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8">
-        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#c084fc;#f472b6;#38bdf8" dur="6s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#c084fc;#f472b6;#38bdf8" dur="5s" repeatCount="indefinite" />
       </stop>
       <stop offset="50%" stop-color="#c084fc">
-        <animate attributeName="stop-color" values="#c084fc;#f472b6;#38bdf8;#818cf8;#c084fc" dur="6s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#c084fc;#f472b6;#38bdf8;#818cf8;#c084fc" dur="5s" repeatCount="indefinite" />
       </stop>
       <stop offset="100%" stop-color="#f472b6">
-        <animate attributeName="stop-color" values="#f472b6;#38bdf8;#818cf8;#c084fc;#f472b6" dur="6s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#f472b6;#38bdf8;#818cf8;#c084fc;#f472b6" dur="5s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
   </defs>
 
   <rect width="800" height="140" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   
-  <text x="50%" y="58" dominant-baseline="middle" text-anchor="middle" font-family="'Segoe UI', Roboto, monospace" font-size="44" font-weight="800" letter-spacing="4" fill="url(#neonGrad)">
+  <text x="50%" y="58" dominant-baseline="middle" text-anchor="middle" font-family="'Segoe UI', Roboto, monospace" font-size="46" font-weight="800" letter-spacing="5" fill="url(#neonGrad)">
     WIZAR1XX
   </text>
   

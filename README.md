@@ -1,18 +1,8 @@
-﻿```text
-╔══════════════════════════════════════════════════════════════════════════════╗
-║  wizar1xx@production:~$ ./system_info.sh --all                               ║
-║                                                                              ║
-║             _                _                                               ║
-║  __      __(_)______ _ _ __ / |_  ____  __                                   ║
-║  \ \ /\ / /| |_  / _` | '__|| \ \/ /\ \/ /                                   ║
-║   \ V  V / | |/ / (_| | |   | |>  <  >  <                                    ║
-║    \_/\_/  |_/___\__,_|_|   |_/_/\_\/_/\_\                                   ║
-║                                                                              ║
-║  :: ROLE       Backend & Systems Software Engineer                           ║
-║  :: CORE       Python 3.10+ • FastAPI • Asyncio • SQLite • C++ • JavaScript  ║
-║  :: DOMAINS    Distributed Task Queues • Telemetry & APM • Control Systems   ║
-╚══════════════════════════════════════════════════════════════════════════════╝
-```
+﻿<div align="center">
+  <img src="banner.svg" alt="wizar1xx banner" width="100%" />
+</div>
+
+---
 
 ### `01 // PRODUCTION & ENGINEERING PORTFOLIO`
 
@@ -127,4 +117,5 @@ tools       = ["Git", "GitHub", "VS Code", "REST API"]
 <div align="center">
   <code>[ STATUS: READY FOR BACKEND / PYTHON ENGINEERING CHALLENGES ]</code>
 </div>
+
 
